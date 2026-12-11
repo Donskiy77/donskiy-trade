@@ -208,7 +208,7 @@ function addEntry(){
 let name=document.getElementById('entryName').value.trim();
 let amount=document.getElementById('entryAmount').value.trim();
 if(!name||!amount){alert('Fill in both fields');return}
-data.history.unshift({name,date:'Just now · Simulator',amount});
+data.history.unshift({name,date:'Только что',amount});
 persist();render();
 document.getElementById('entryName').value='';
 document.getElementById('entryAmount').value='';
